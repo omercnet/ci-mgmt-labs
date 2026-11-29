@@ -437,6 +437,9 @@ type publish struct {
 	PublisherAction string `yaml:"publisherAction"`
 	SDK             string `yaml:"sdk"`
 	CDN             bool   `yaml:"cdn"`
+	// NugetUser enables NuGet trusted publishing (OIDC) for this nuget.org user,
+	// replacing the static NUGET_PUBLISH_KEY secret.
+	NugetUser string `yaml:"nugetUser"`
 }
 
 func loadDefaultConfig() (Config, error) {

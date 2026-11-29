@@ -62,6 +62,9 @@ jobs:
     name: publish
     permissions:
       contents: write
+#{{- if .Config.Publish.NugetUser }}#
+      id-token: write
+#{{- end }}#
     needs:
       - prerequisites
       - build_provider
