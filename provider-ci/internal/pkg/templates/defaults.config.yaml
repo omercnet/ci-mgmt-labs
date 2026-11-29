@@ -140,6 +140,9 @@ publish:
   sdk: all
   # Publish the plugin binaries to the Pulumi CDN (get.pulumi.com) - requires AWS credentials for S3 upload
   cdn: true
+  # nuget.org username for trusted publishing (OIDC). When set, publish jobs get id-token: write and
+  # exchange the OIDC token for a short-lived API key instead of using the NUGET_PUBLISH_KEY secret.
+  # nugetUser: ""
 
 # Enables automatic registry index doc file generation. Intended for use with Tier 2/3 providers.
 registryDocs: false
