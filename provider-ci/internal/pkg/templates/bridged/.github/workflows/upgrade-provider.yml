@@ -103,6 +103,9 @@ jobs:
           automerge: #{{ .Config.AutoMergeProviderUpgrades }}#
           target-version: ${{ steps.target_version.outputs.version }}
           allow-missing-docs: #{{ .Config.AllowMissingDocs }}#
+#{{- if .Config.UpgradePRTitlePrefix }}#
+          pr-title-prefix: "#{{ .Config.UpgradePRTitlePrefix }}#"
+#{{- end }}#
         env:
           GH_TOKEN: ${{ secrets.PULUMI_PROVIDER_AUTOMATION_TOKEN || secrets.GITHUB_TOKEN }}
 #{{ end -}}#

@@ -221,6 +221,10 @@ autoMergeProviderUpgrades: true
 # Whether we allow missing docs in the provider.
 allowMissingDocs: true
 
+# Prefix for upstream provider upgrade PR titles, prepended verbatim (include the trailing space),
+# e.g. "feat: " for Conventional Commits.
+# upgradePRTitlePrefix: ""
+
 # Where the go.mod file for the skd lives
 sdkModuleDir: "sdk"
 
