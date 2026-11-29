@@ -318,6 +318,10 @@ type Config struct {
 	// Defaults to false.
 	AllowMissingDocs bool `yaml:"allowMissingDocs"`
 
+	// UpgradePRTitlePrefix is prepended verbatim to upstream provider upgrade PR titles, e.g.
+	// "feat: " so the squashed commit is a Conventional Commit. Empty by default.
+	UpgradePRTitlePrefix string `yaml:"upgradePRTitlePrefix"`
+
 	// NoSchema is useful for providers such as parameterized providers that do not check in
 	// a fixed schema into the repository.
 	NoSchema bool `yaml:"noSchema"`

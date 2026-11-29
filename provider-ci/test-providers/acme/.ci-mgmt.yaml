@@ -5,6 +5,7 @@ major-version: 0
 providerDefaultBranch: main
 upstreamProviderOrg: vancluever
 publishRegistry: false
+upgradePRTitlePrefix: "feat: "
 languages:
     - dotnet
     - go
