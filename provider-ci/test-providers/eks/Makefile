@@ -285,7 +285,7 @@ upstream: .make/upstream
 # - Run make ci-mgmt to apply the change locally.
 #
 ci-mgmt: .ci-mgmt.yaml
-	go run github.com/omercnet/ci-mgmt-labs/provider-ci@master generate
+	go run github.com/omercnet/ci-mgmt-labs/provider-ci@d7ca9fc0f65a00db733656959d34535a7f095c16 generate
 .PHONY: ci-mgmt
 
 # Start debug server for tfgen
